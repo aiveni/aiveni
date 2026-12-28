@@ -4,7 +4,7 @@
 
 He pasado dos años construyendo un SaaS del sector energético en **Zenit**, en todas sus capas: el modelo de datos en PostgreSQL y PostGIS, la lógica de negocio con Django, las pantallas con HTMX y Alpine.js, y los tests automáticos. Soy graduado en Ingeniería Informática por la UPV/EHU.
 
-Ahora estoy aprendiendo a construir aplicaciones con IA y **busco un puesto de backend o full stack con Python**.
+Ahora estoy aprendiendo a construir aplicaciones con IA y **estoy abierto a nuevas oportunidades**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aitor_Velaz-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aitor-velaz-0a232130a/)
 
