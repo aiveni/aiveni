@@ -6,7 +6,7 @@ He pasado dos años construyendo un SaaS del sector energético en **Zenit**, en
 
 Ahora estoy aprendiendo a construir aplicaciones con IA y **busco un puesto de backend o full stack con Python**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aitor_Velaz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aitor-velaz-0a232130a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aitor_Velaz-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aitor-velaz-0a232130a/)
 
 ---
 
@@ -16,7 +16,7 @@ Ahora estoy aprendiendo a construir aplicaciones con IA y **busco un puesto de b
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
 
 **Frontend** &nbsp;
-![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=flat-square&logo=htmx&logoColor=white) ![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
+![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=flat-square&logo=htmx&logoColor=white) ![Alpine.js](https://img.shields.io/badge/Alpine.js-2D3441?style=flat-square&logo=alpinedotjs&logoColor=8BC0D0) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
 **IA** &nbsp;
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-555555?style=flat-square&logo=openai&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
@@ -41,11 +41,9 @@ Es una web en Django que te dice a qué hora sale más barata la luz, revisa tu 
 
 ## 💼 Experiencia
 
-| | |
-|---|---|
-| **Zenit** · Desarrollador full stack (Python y Django) | 2024 – 2026 |
-| **Innovae** · TFG: texturizado y animación de modelos 3D en la web (Laravel, Babylon.js, realidad aumentada) | 2024 |
-| **ZITU** · Desarrollador en prácticas (Angular, C#) | 2023 |
+- **Zenit** · Desarrollador full stack (Python y Django) · *2024 – 2026*
+- **Innovae** · TFG: texturizado y animación de modelos 3D en la web con Laravel, Babylon.js y realidad aumentada · *2024*
+- **ZITU** · Desarrollador en prácticas con Angular y C# · *2023*
 
 ## 🌍 Idiomas
 
